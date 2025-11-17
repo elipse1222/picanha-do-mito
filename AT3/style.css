@@ -1,0 +1,68 @@
+@media screen {
+    
+} 
+    
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+.nomeprod{
+    margin-right: 40%;
+}
+header{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    margin: auto;
+
+}
+.pt{
+    margin-top:10% ;
+}
+.text{
+    align-self: flex-start;
+    width: 50%;
+    height: 50%;
+    text-align: center;
+
+}
+.bt :hover{
+    background-color: rgb(0, 46, 11);
+}
+.bt{
+
+background-color: green;
+color: rgb(255, 255, 255);
+border-color:yellow ;
+width:fit-content;
+box-sizing: content-box;
+
+margin: 10%;
+border-style:solid;
+border-radius: 20%;
+padding: 2%;
+
+}
+.produto{
+    align-self: flex-end;
+    width: 50%;
+
+}
+.produto img{
+    height: 70%;
+    margin: 5%;
+    width: 70%;
+    border-radius: 5%;
+
+}
+.divitem{
+        display: flex;
+    margin: 2%;
+    justify-self:end;
+}
+nav{
+    display: flex;
+}
